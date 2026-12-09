@@ -1,0 +1,2 @@
+ERROR 5 logout_without_login
+SESSIONS 2
